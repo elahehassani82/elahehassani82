@@ -1,69 +1,104 @@
 ![Elahe Hassani - Burgundy Gray Banner](https://capsule-render.vercel.app/api?type=waving&color=0:252525,45:800020,100:454545&height=220&section=header&text=ELAHE%20HASSANI&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING&descSize=15&descAlignY=60)
 
-# Hi, I'm Elahe! 👋
 
-**M.Sc. Student in Artificial Intelligence | AI Enthusiast**
+<div align="center">
 
-Passionate about Artificial Intelligence and intelligent technologies, with an interest in exploring modern AI methods and building practical projects.
+# Hi, I'm Elahe 👋
+
+### M.Sc. Student in Artificial Intelligence
+
+**LLM Research · AI Agents · Intelligent Automation · Benchmarking**
+
+*Exploring intelligence. Engineering autonomy. Evaluating capabilities.*
+
+I'm an AI graduate student passionate about Large Language Models,
+agentic systems, and intelligent automation.
+
+Currently exploring research papers, studying emerging AI architectures,
+and building my foundation in LLM-based systems through Python,
+experimentation, and continuous learning.
+
+</div>
 
 ---
 
-## 🧠 Areas of Interest
+## 🧠 Research Interests
 
-- 🤖 **Robotics:** Humanoid Robotics, Robot Learning, Autonomous Systems
-- 🧠 **Artificial Intelligence:** Machine Learning, Intelligent Systems
-- 💬 **Large Language Models:** LLMs, Prompt Engineering, RAG
-- 🕸️ **Deep Learning:** Neural Networks, Representation Learning
-- 👁️ **Vision-Language Models:** VLMs, Multimodal AI, Computer Vision
-- ⚡ **Emerging AI:** AI Agents, Reinforcement Learning, Generative AI
+<p align="center">
+  <img src="https://img.shields.io/badge/LLMs-59202F?style=flat-square&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AI_Agents-6B263D?style=flat-square&logo=probot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Intelligent_Automation-34343A?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Benchmarking-45454D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Agentic_AI-59202F?style=flat-square"/>
+  <img src="https://img.shields.io/badge/LLM_Evaluation-34343A?style=flat-square"/>
+</p>
+
+- Large Language Models & emerging capabilities
+- Autonomous AI Agents & agent architectures
+- LLM-powered automation and intelligent workflows
+- Benchmarking, evaluation & reliability of AI systems
+- Research-driven development and experimentation
+
+---
+
+## 🔬 Research & Learning
+
+Currently focusing on:
+
+- Reading and analyzing recent research papers in LLMs and Agentic AI
+- Exploring AI agent architectures, tool use, and autonomous workflows
+- Understanding benchmarking and evaluation methodologies
+- Translating research ideas into practical Python experiments
+
+**Research → Implementation → Evaluation → Improvement**
+
+---
 
 ## 🛠️ Technologies & Tools
 
-![Python](https://img.shields.io/badge/Python-800020?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-454545?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-800020?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-252525?style=for-the-badge&logo=github&logoColor=white)
-![AI](https://img.shields.io/badge/Artificial_Intelligence-800020?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-454545?style=for-the-badge)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark"/>
+</p>
 
-## 🚀 Featured Projects
-
-### 📊 Statistical Learning — Homework 01 & 02
-
-Coursework and practical exercises related to Statistical Learning.
-
-[View Repository](https://github.com/elahehassani82/statistical-learning-hw01-02)
-
-### 🧮 Calculate BMI
-
-A project focused on calculating Body Mass Index (BMI).
-
-[View Repository](https://github.com/elahehassani82/Calculate_BMI)
-
-### 🎓 Zand University
-
-A university-related project.
-
-[View Repository](https://github.com/elahehassani82/Zand-University)
+<p align="center">
+  <img src="https://img.shields.io/badge/AI_Research-59202F?style=flat-square"/>
+  <img src="https://img.shields.io/badge/LLM_Experiments-34343A?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Prompt_Engineering-6B263D?style=flat-square"/>
+</p>
 
 ---
 
-## 📊 GitHub Statistics
+## 📂 Research & Projects
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=elahehassani82&show_icons=true&hide_border=true&bg_color=252525&title_color=C77D91&text_color=E0E0E0&icon_color=800020)
-
-## 💻 Most Used Programming Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=elahehassani82&layout=donut&hide_border=true&bg_color=252525&title_color=C77D91&text_color=E0E0E0)
-
-*Language percentages are calculated from code in public repositories. They do not represent skill level.*
-
-## 📈 Contribution Activity
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=elahehassani82&bg_color=252525&color=C77D91&line=800020&point=FFFFFF&area=true&hide_border=true)
+| Area | Focus |
+|------|-------|
+| LLM Research | Paper reading, experiments & implementations |
+| AI Agents | Agent architectures, tool use & workflows |
+| AI Automation | Intelligent task automation |
+| Benchmarking | Model evaluation & performance analysis |
+| Machine Learning | Foundations, algorithms & practical projects |
 
 ---
 
-**Learning, exploring, and building intelligent solutions.**
+## 📊 GitHub Analytics
 
-![Burgundy Gray Footer](https://capsule-render.vercel.app/api?type=waving&color=0:252525,45:800020,100:454545&height=120&section=footer)
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=elahehassani82&show_icons=true&theme=dark&title_color=C77A91&icon_color=9B3D5B&text_color=C9CDD3&bg_color=0D1117&border_color=303033" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=elahehassani82&layout=compact&theme=dark&title_color=C77A91&text_color=C9CDD3&bg_color=0D1117&border_color=303033" height="165"/>
+
+</div>
+
+---
+
+## 🌱 My Journey
+
+*Learning to build intelligent systems, one experiment at a time.*
+
+<div align="center">
+
+**Researching · Experimenting · Building · Evolving**
+
+</div>
+
