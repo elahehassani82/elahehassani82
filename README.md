@@ -1,5 +1,5 @@
 
-<div align="center">
+<div align="left">
 
 ![Elahe Hassani - Burgundy Gray Banner](https://capsule-render.vercel.app/api?type=waving&color=0:252525,45:800020,100:454545&height=220&section=header&text=ELAHE%20HASSANI&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=LLM%20RESEARCH%20%7C%20AI%20AGENTS%20%7C%20INTELLIGENT%20SYSTEMS&descSize=15&descAlignY=60)
 
@@ -57,7 +57,7 @@ My current focus:
 - 📈 Studying benchmarking and evaluation methodologies
 - 🐍 Building practical experiments and implementations with Python
 
-<div align="center">
+<div align="left">
 
 **Research → Experiment → Evaluate → Improve**
 
@@ -132,7 +132,7 @@ Exploring research-driven implementations in:
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+<div align="left">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=elahehassani82&show_icons=true&hide_border=true&bg_color=252525&title_color=C77D91&text_color=E0E0E0&icon_color=800020)
 
@@ -142,7 +142,7 @@ Exploring research-driven implementations in:
 
 ## 💻 Most Used Programming Languages
 
-<div align="center">
+<div align="left">
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=elahehassani82&layout=donut&hide_border=true&bg_color=252525&title_color=C77D91&text_color=E0E0E0)
 
@@ -154,7 +154,7 @@ Exploring research-driven implementations in:
 
 ## 📈 Contribution Activity
 
-<div align="center">
+<div align="left">
 
 ![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=elahehassani82&bg_color=252525&color=C77D91&line=800020&point=FFFFFF&area=true&hide_border=true)
 
@@ -162,7 +162,7 @@ Exploring research-driven implementations in:
 
 ---
 
-<div align="center">
+<div align="left">
 
 ### Learning. Researching. Building.
 
